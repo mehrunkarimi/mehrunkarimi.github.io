@@ -546,15 +546,21 @@ function Editorial({ path }) {
               {me.email}
             </a>
           )}
-          <div>
-            {["WhatsApp", "LinkedIn", "Instagram"].map(
-              (k) =>
-                me[k] && (
-                  <a key={k} href={me[k]}>
-                    {k} ↗
-                  </a>
-                ),
-            )}
+          {(me.WhatsApp || me.Instagram) && (
+            <nav className="contact-methods" aria-label="Direct contact">
+              {me.WhatsApp && <a href={me.WhatsApp} target="_blank" rel="noopener noreferrer">
+                <small>WhatsApp</small>
+                <bdi dir="ltr">{("+" + me.WhatsApp.split("/")[3]).replace(/^\+968(\d{4})(\d{4})$/, "+968 $1 $2")}</bdi>
+                <span aria-hidden="true">↗</span>
+              </a>}
+              {me.Instagram && <a href={me.Instagram} target="_blank" rel="noopener noreferrer">
+                <small>Instagram</small><bdi dir="ltr">@{me.Instagram.split("/")[3]}</bdi>
+                <span aria-hidden="true">↗</span>
+              </a>}
+            </nav>
+          )}
+          <div className="contact-extras">
+            {me.LinkedIn && <a href={me.LinkedIn} target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>}
             {cv}
           </div>
         </div>

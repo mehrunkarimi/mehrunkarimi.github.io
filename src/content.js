@@ -26,9 +26,9 @@ export const profile = {
   },
   "cv": "documents/cv.pdf",
   "email": "Mehrunkarimi@gmail.com",
-  "WhatsApp": "",
+  "WhatsApp": "https://wa.me/96877266442",
   "LinkedIn": "https://www.linkedin.com/in/mehran-karimi-41460b209/",
-  "Instagram": ""
+  "Instagram": "https://www.instagram.com/mehrunkarimi/"
 };
 export const research = {
   "interests": [
