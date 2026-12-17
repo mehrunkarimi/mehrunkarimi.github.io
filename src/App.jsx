@@ -199,6 +199,11 @@ function Header({ overlay, open, set, current }) {
     </>
   );
 }
+function Signature() {
+  const name = me.name.trim();
+  const split = name.lastIndexOf(" ");
+  return split < 0 ? name : <>{name.slice(0, split)} <i>{name.slice(split + 1)}</i></>;
+}
 function Hero({ open }) {
   const [i, set] = useState(0),
     p = slides[i],
@@ -262,7 +267,7 @@ function Hero({ open }) {
               </>
             )}
           </div>
-          <h1>{p.title}</h1>
+          <h1 className={i === 0 ? "signature" : undefined}>{i === 0 ? <Signature /> : p.title}</h1>
           {p.statement ? (
             <p>{p.statement}</p>
           ) : (
@@ -286,7 +291,7 @@ function Works({ path }) {
   return (
     <section className="page works">
       <div className="worksTitle">
-        <h1>Selected Works</h1>
+        <h1>Selected <i>Works</i></h1>
         
       </div>
       <div className="toolbar">
@@ -537,7 +542,7 @@ function Editorial({ path }) {
             <Photo priority pic={featured[0].cover} />
             
           </div>
-          <h2>{me.name.toUpperCase()}</h2>
+          <h2 className="signature"><Signature /></h2>
           {me.role}
           <br />
           {me.location}

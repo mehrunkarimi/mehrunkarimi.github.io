@@ -6,7 +6,7 @@ const paths = [...Object.keys(pages), ...projects.map(route)];
 assert.equal(paths.length, new Set(paths).size);
 for (const path of paths) {
   const html = fs.readFileSync("dist/" + path + "/index.html", "utf8");
-  assert(html.includes("<h1>") && html.includes("og:title"), path);
+  assert(/<h1\b[^>]*>[\s\S]+?<\/h1>/.test(html) && html.includes("og:title"), path);
   for (const [, link] of html.matchAll(/(?:href|src)="(\/[^"]*)"/g)) {
     assert(link.startsWith(base), link);
     assert(
@@ -36,3 +36,4 @@ console.log(
     " routes at " +
     base,
 );
+

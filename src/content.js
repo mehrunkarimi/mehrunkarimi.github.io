@@ -480,7 +480,7 @@ export const filters = [
   "Competitions"
 ];
 export const introduction = {
-  "title": "MEHRAN KARIMI",
+  "title": "Mehran Karimi",
   "category": "ARCHITECTURE & SPATIAL RESEARCH",
   "statement": "Architecture shaped by climate, culture and human experience.",
   "cover": {
