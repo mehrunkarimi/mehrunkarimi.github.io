@@ -1432,4 +1432,12 @@ body:has(.navigation[open]) .hero :is(.caption, .controls, .note) {
 }
 
 
-article .split p{white-space:pre-line;line-height:1.72} .hero .caption{text-shadow:0 1px 6px #0009}.hero:after{background:linear-gradient(0deg,#0009,transparent 54%)}.contact .email{overflow-wrap:anywhere} .sequence .open img{height:auto} .hero>.caption{pointer-events:none}.hero .action{pointer-events:auto}
+.about-page .portrait{width:min(100%,390px);aspect-ratio:4/5;height:auto;object-position:center 30%;margin:0 0 clamp(28px,4vw,62px)}
+@media(max-width:740px){
+  .about-page .split:has(.portrait){flex-direction:column}
+  .about-page .split:has(.portrait)>div:first-child{display:contents}
+  .about-page .portrait{order:-2;margin:0;width:min(78vw,350px)}
+  .about-page .split:has(.portrait)>div:last-child{order:-1}
+}
+
+article .split p{white-space:pre-line;line-height:1.72} .hero .caption{text-shadow:0 1px 6px #0009}.hero:after{background:linear-gradient(25deg,#0006,transparent 48%),linear-gradient(0deg,#0008,transparent 54%)}.contact .email{overflow-wrap:anywhere} .sequence .open img{height:auto} .hero>.caption{pointer-events:none}.hero .action{pointer-events:auto}

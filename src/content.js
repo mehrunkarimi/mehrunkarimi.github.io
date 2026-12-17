@@ -18,7 +18,12 @@ export const profile = {
   ],
   "education": [],
   "experience": [],
-  "portrait": null,
+  "portrait": {
+    "src": "images/portrait.webp",
+    "width": 1254,
+    "height": 1254,
+    "alt": "Mehran Karimi"
+  },
   "cv": "documents/cv.pdf",
   "email": "Mehrunkarimi@gmail.com",
   "WhatsApp": "",
@@ -479,10 +484,10 @@ export const introduction = {
   "category": "ARCHITECTURE & SPATIAL RESEARCH",
   "statement": "Architecture shaped by climate, culture and human experience.",
   "cover": {
-    "src": "images/behin-hospital/03.webp",
+    "src": "images/forgotten-future/03.webp",
     "width": 1672,
     "height": 941,
-    "alt": "Sheltered walkway and courtyard"
+    "alt": "Curving balcony slabs seen from below"
   }
 };
 export const route = p => "projects/" + p.slug;

@@ -495,7 +495,7 @@ function Editorial({ path }) {
       {path === "about" ? (
         <div className="split">
           <div>
-            {me.portrait && <Photo pic={me.portrait} />}
+            {me.portrait && <Photo className="portrait" priority pic={me.portrait} />}
             <List title="Software" items={me.software} />
             {cv}
           </div>
