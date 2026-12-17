@@ -358,6 +358,99 @@ export const projects = [
         "width": 1672,
         "height": 941,
         "alt": "Courtyard with a vertical opening"
+      },
+      {
+        "src": "images/behin-hospital/13.webp",
+        "width": 1261,
+        "height": 1247,
+        "alt": "Roof Plan"
+      },
+      {
+        "src": "images/behin-hospital/14.webp",
+        "width": 1243,
+        "height": 1265,
+        "alt": "First Floor Plan"
+      },
+      {
+        "src": "images/behin-hospital/15.webp",
+        "width": 1245,
+        "height": 1263,
+        "alt": "Ground Floor Plan"
+      },
+      {
+        "src": "images/behin-hospital/16.webp",
+        "width": 2000,
+        "height": 668,
+        "alt": "Section"
+      },
+      {
+        "src": "images/behin-hospital/17.webp",
+        "width": 2000,
+        "height": 669,
+        "alt": "Section"
+      },
+      {
+        "src": "images/behin-hospital/18.webp",
+        "width": 2000,
+        "height": 669,
+        "alt": "Section"
+      },
+      {
+        "src": "images/behin-hospital/19.webp",
+        "width": 2000,
+        "height": 668,
+        "alt": "Section"
+      },
+      {
+        "src": "images/behin-hospital/20.webp",
+        "width": 2000,
+        "height": 1000,
+        "alt": "Urban"
+      }
+    ],
+    "drawings": [],
+    "featured": true
+  },
+  {
+    "id": 5,
+    "slug": "project-mxrvdqlq",
+    "title": "Konar Villa | Exterior Architectural Rendering",
+    "location": "Qeshm Island, Hormozgan, Iran",
+    "year": "2025",
+    "status": "",
+    "category": "Residential Architecture",
+    "description": "",
+    "approach": "An exterior architectural visualization of a courtyard villa organized around a central swimming pool. Perforated brick screens, textured walls and desert planting define the material palette, while sunlight, reflections and human figures convey scale and atmosphere. ",
+    "design": "",
+    "visualization": "",
+    "tags": [
+      "Architecture",
+      "Visualization"
+    ],
+    "cover": {
+      "src": "images/project-mxrvdqlq/01.webp",
+      "width": 895,
+      "height": 1120,
+      "alt": "Konar Villa"
+    },
+    "gallery": [
+      {
+        "src": "images/project-mxrvdqlq/02.webp",
+        "width": 895,
+        "height": 1120,
+        "alt": "Konar Villa"
+      },
+      {
+        "src": "images/project-mxrvdqlq/03.webp",
+        "width": 864,
+        "height": 1152,
+        "alt": "Konar Villa"
+      },
+      {
+        "src": "images/project-mxrvdqlq/04.webp",
+        "width": 895,
+        "height": 1120,
+        "alt": "Konar Villa"
       }
     ],
     "drawings": [],
